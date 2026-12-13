@@ -1,0 +1,6 @@
+{
+  "attributes": {
+    "ServerOnly": true,
+    "LoaderPriority": 10
+  }
+}

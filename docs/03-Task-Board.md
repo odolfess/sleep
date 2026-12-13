@@ -2,7 +2,7 @@
 title: Task Board — Sleep Simulator
 type: board
 status: active
-milestone: M0
+milestone: M1
 updated: 2026-12-13
 tags: [tasks, milestones, m0]
 ---
@@ -29,12 +29,12 @@ One milestone at a time. A milestone is done when all five CLI gates pass, Studi
 
 ## M1 — Data + networking
 
-- [ ] `Core/Networking`: packet table + `t` schemas, `LoaderPriority` 20
-- [ ] `Core/PlayerData`: DataService session, default profile, `DataSync` on join
-- [ ] Save on `PlayerRemoving`, autosave loop, `BindToClose` flush
-- [ ] Reject malformed payloads at the NetRay boundary (spec)
-- [ ] Jest spec for profile defaults + validation
-- [ ] Studio playtest: join/leave, profile persists
+- [x] `Core/Networking`: packet table + `t` schemas, `LoaderPriority` 20
+- [x] `Core/PlayerData`: DataService session, default profile, `DataSync` on join
+- [x] Save on `PlayerRemoving`, autosave loop, `BindToClose` flush
+- [x] Reject malformed payloads at the NetRay boundary (spec)
+- [x] Jest spec for profile defaults + validation
+- [x] Studio playtest: join/leave, profile persists
 
 ## M2 — Sleep loop + HUD
 
