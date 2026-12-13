@@ -6,6 +6,24 @@
       "$className": "ReplicatedStorage",
       "Packages": {
         "$path": "../../roblox_packages"
+      },
+      "Vendor": {
+        "$className": "Folder",
+        "DataService": {
+          "$path": "../../rbxm_packages/DataService.rbxm"
+        },
+        "NetRay": {
+          "$path": "../../rbxm_packages/NetRay.rbxm"
+        },
+        "SwiftCast": {
+          "$path": "../../rbxm_packages/SwiftCast.rbxm"
+        },
+        "ContextActionUtility": {
+          "$path": "../../rbxm_packages/ContextActionUtility.rbxm"
+        },
+        "GoodPool": {
+          "$path": "../../rbxm_packages/GoodPool.rbxm"
+        }
       }
     },
     "ServerScriptService": {

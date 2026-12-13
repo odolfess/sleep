@@ -9,8 +9,14 @@ sourcemap.json
 build/
 globalTypes*.d.luau
 
+# Local `rojo serve` output
+rojo-serve*.log
+
 # Place files and Studio's lock files
 *.rbxl
 *.rbxlx
 *.rbxl.lock
 *.rbxlx.lock
+
+# graphify tool output
+graphify-out/
