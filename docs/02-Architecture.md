@@ -156,6 +156,19 @@ Geometry rule: anything the server reasons about (bed positions, zone volumes, a
 committed as `places/main/src/Workspace/*.model.json`; Studio MCP builds/measures it first, then the
 values are written to disk, so a fresh `rojo build` reproduces the place.
 
+## Toolchain
+
+| Tool | Role | When |
+| --- | --- | --- |
+| Rojo + Rojo plugin in Studio | disk → place sync (`rojo serve`) | always |
+| Studio MCP | 3D authoring, tags/attributes, playtest, console checks | always |
+| `figma-console-mcp` | UI layout and design-token inspection before building `centau/vide` components | M2+, before any `UI/SleepHud` / `UI/DreamClient` layout work |
+| [`forma-rust-blender`](https://github.com/Maathony/forma-rust-blender-) | lightweight 3D asset/mesh refinement | **deferred to M5 (Polish)**; not used in M1–M4 |
+
+`docs/` is also the Obsidian vault, exposed as a Windows directory junction at
+`C:\Users\Odi\Documents\Vault\fess\Roblox Studio\Sleep Simulator`. Edit through Git, never through
+the vault copy.
+
 ## Quality gates
 
 Run from the repo root, each as its own command:

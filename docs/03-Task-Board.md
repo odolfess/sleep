@@ -40,6 +40,7 @@ One milestone at a time. A milestone is done when all five CLI gates pass, Studi
 
 - [ ] `Gameplay/Sleep`: sleepiness tick, asleep state from `SleepZone` membership
 - [ ] `Bed`/`SleepZone` observers via `Observers`, cleanup via `Trove`
+- [ ] Inspect Figma layout/tokens with `figma-console-mcp` before building `UI/SleepHud`
 - [ ] Client `UI/SleepHud` (vide): meter, asleep state, coins/sec
 - [ ] `Workspace/SleepZones` committed as `.model.json` with tag + `DrainRate`
 - [ ] Studio playtest: enter/leave zone toggles state, HUD follows
@@ -64,5 +65,6 @@ One milestone at a time. A milestone is done when all five CLI gates pass, Studi
 
 - [ ] Rebirth cost/multiplier + reset flow in `Core/PlayerData`
 - [ ] Offline earnings on load
+- [ ] Lightweight 3D asset/mesh refinement with `forma-rust-blender` (deferred to M5 Polish)
 - [ ] Sound/lighting pass, HUD copy, number formatting
 - [ ] Final gate run + publish-ready `tools/ci/build`
